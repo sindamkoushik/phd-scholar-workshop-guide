@@ -1,0 +1,64 @@
+{
+  "event_categories": [
+    "International Conference",
+    "National Conference",
+    "International Workshop",
+    "National Workshop",
+    "Workshop",
+    "Conference",
+    "FDP",
+    "STTP",
+    "Seminar",
+    "Symposium",
+    "Training Programme",
+    "Research Programme"
+  ],
+  "institution_types": [
+    "Government",
+    "Private",
+    "Central University",
+    "State University",
+    "IIT",
+    "NIT",
+    "IIIT",
+    "Research Institute",
+    "Professional Society",
+    "Other"
+  ],
+  "event_modes": [
+    "Offline",
+    "Online",
+    "Hybrid"
+  ],
+  "research_domains": [
+    "Electronics and Communication",
+    "Electrical Engineering",
+    "Computer Science",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Robotics",
+    "Internet of Things",
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Biotechnology",
+    "Biomedical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Management",
+    "Social Sciences",
+    "Research Methodology & Publication",
+    "Patent & IPR",
+    "Interdisciplinary Research",
+    "Other"
+  ],
+  "scholar_opportunities": [
+    "free_registration",
+    "travel_grant",
+    "accommodation",
+    "student_discount",
+    "paper_presentation",
+    "participation_certificate"
+  ]
+}

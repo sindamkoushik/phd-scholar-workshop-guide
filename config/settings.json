@@ -1,0 +1,37 @@
+{
+  "project_name": "PhD Scholar Workshop & Conference Guide",
+  "tagline": "Discover. Learn. Research. Connect.",
+  "timezone": "Asia/Kolkata",
+  "deadline_approaching_days": 7,
+  "announcement_retention_days": 30,
+  "archive_expired_events": true,
+  "http": {
+    "user_agent": "PhDScholarWorkshopGuideBot/1.0 (+https://github.com/your-org/phd-scholar-workshop-guide; academic-event-aggregator)",
+    "timeout_seconds": 20,
+    "min_delay_seconds": 1.5,
+    "max_retries": 3,
+    "respect_robots_txt": true,
+    "max_pages_per_source": 15
+  },
+  "deduplication": {
+    "title_similarity_threshold": 84,
+    "date_tolerance_days": 1
+  },
+  "search_discovery": {
+    "enabled": true,
+    "max_results_per_query": 10,
+    "queries": [
+      "international conference India 2026 2027 call for papers registration",
+      "national workshop PhD scholars research methodology India",
+      "AICTE ATAL FDP faculty development programme India",
+      "short term training programme STTP IIT NIT IIIT India",
+      "IEEE ACM conference India call for papers",
+      "DST ANRF SERB CSIR research workshop symposium India",
+      "scientific writing patent IPR workshop university India",
+      "AI ML robotics IoT hands-on workshop college India"
+    ]
+  },
+  "github": {
+    "repository": "sindamkoushik/phd-scholar-workshop-guide"
+  }
+}

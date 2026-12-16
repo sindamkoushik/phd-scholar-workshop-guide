@@ -1,0 +1,14 @@
+{
+  "name": "phd-scholar-workshop-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated All-India Academic Workshop, Conference and Research Event Discovery Platform",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "collect": "python3 -m collector.main",
+    "collect:dry": "python3 -m collector.main --dry-run",
+    "test:collector": "python3 -m unittest discover -s tests -v"
+  }
+}
