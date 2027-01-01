@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project_name": "PhD Scholar Workshop & Conference Guide",
   "timezone": "Asia/Kolkata",
-  "last_successful_update_ist": "2026-12-31T13:15:55+05:30",
+  "last_successful_update_ist": "2027-01-01T13:29:06+05:30",
   "last_run_status": "success",
   "collection_summary": {
     "websites_checked": 44,
@@ -11,11 +11,11 @@
     "sources_succeeded": 31,
     "sources_temporarily_unavailable": 13,
     "failed_extraction_attempts": 13,
-    "total_active_events": 932,
-    "new_events_discovered": 321,
-    "updated_events": 25,
-    "expired_events_removed": 205,
-    "duplicates_merged": 1675
+    "total_active_events": 967,
+    "new_events_discovered": 178,
+    "updated_events": 16,
+    "expired_events_removed": 171,
+    "duplicates_merged": 1662
   },
   "coverage_notice": "This platform aggregates publicly accessible academic event announcements from a continuously expanding registry of Indian universities, IITs, NITs, IIITs, IISc, IISERs, government agencies, private institutions, professional societies, and conference portals. Coverage is transparent and does not claim to scan every website on the internet."
 }
